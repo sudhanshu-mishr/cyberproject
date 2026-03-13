@@ -1,0 +1,5 @@
+{
+  "name": "Privacy & Security Journey",
+  "description": "An interactive slide-based exploration of Tor Browser, social media privacy, and data-leaking APIs.",
+  "requestFramePermissions": []
+}
